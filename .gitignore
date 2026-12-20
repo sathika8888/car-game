@@ -1,0 +1,12 @@
+node_modules/
+work/
+Windows-x64/
+platform/android/www/
+platform/android/android/
+Race-Night-Offline.html
+*.zip
+*.exe
+*.dll
+*.keystore
+*.jks
+.env*

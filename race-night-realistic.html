@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="si"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b1117"><title>Race Night 3D · South Coast</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="src/style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="menu">
+<header><div class="logo"><i></i>RACE <b>NIGHT</b><sup>3D</sup></div><div class="row"><button id="language">EN</button><button id="prefs" data-si="සැකසුම්" data-en="Settings"></button></div></header>
+<section id="details">
+<div class="tag">01 &nbsp; / &nbsp; SOUTH COAST</div>
+<h1 id="model">VELOCE RS</h1>
+<div class="row"><button id="prev" aria-label="Previous car">❮</button><span id="number">01 / 04</span><button id="next" aria-label="Next car">❯</button><button id="custom" data-si="ගරාජය" data-en="Garage"></button></div>
+<div id="specs"></div>
+</section>
+<footer>
+<label><span data-en="EVENT" data-si="තරගය"></span><select id="mode"><option value="time">Time Trial</option><option value="race">Rival Sprint</option><option value="endless">Endless Traffic</option><option value="drag">Drag · 402 m</option><option value="drift">Drift Run</option></select></label>
+<label><span data-en="ROUTE" data-si="මාර්ගය"></span><select id="route"><option value="coast">Galle Coast</option><option value="hills">Hill Climb</option></select></label>
+<div id="best"></div>
+<button class="accent" id="start" disabled>Loading…</button>
+</footer></div>
+<div id="play" hidden>
+<div class="bar"><div><strong id="clock"></strong><div id="progress"></div></div>
+<div class="row"><button id="cam" aria-label="Camera">CAM</button><button id="pause" aria-label="Pause">Ⅱ</button></div></div>
+<div id="track"><b id="fill"></b></div>
+<canvas id="map" width="140" height="240"></canvas><div id="note"></div>
+<div id="speedo"><strong id="speed"></strong> KM/H <em id="gear"></em><div class="meter"><b id="rpm"></b></div><small id="telemetry"></small></div>
+<div id="controls">
+<div><button id="left" aria-label="Left">❮</button><button id="right" aria-label="Right">❯</button></div>
+<div><div id="manual" hidden><button id="down">−</button><button id="up">+</button></div><button id="hand">DRIFT</button><button id="brake">BRAKE</button><button class="accent" id="gas">GAS</button></div>
+</div></div>
+<div id="overlay" hidden><article><div class="tag">RACE NIGHT &nbsp; / &nbsp; 3D</div><h2 id="title"></h2><div id="summary"></div>
+<button id="resume" class="accent" data-en="Continue" data-si="දිගටම ධාවනය කරන්න"></button>
+<button id="restart" data-en="Restart" data-si="නැවත පටන් ගන්න"></button><button id="replay" data-en="Replay" data-si="නැවත බලන්න"></button><button id="home" data-en="Main menu" data-si="මුල් තිරය"></button></article></div>
+<dialog id="panel"><form method="dialog"><button class="close">✕</button><h2 id="heading"></h2>
+<div id="settings"></div><button class="accent" data-en="Done" data-si="හරි"></button></form></dialog>
+<div id="error" hidden></div>
+<script src="vendor/three.min.js"></script><script src="vendor/GLTFLoader-umd.js"></script><script src="vendor/RGBELoader-umd.js"></script><script src="car-model-data.js"></script>
+<script src="src/drive.js"></script><script src="src/coast.js"></script><script src="src/wheels.js"></script><script src="src/render.js"></script><script src="src/controls.js"></script><script src="src/app.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name":"race-night-android","version":"0.3.3","private":true,
+  "dependencies":{"@capacitor/android":"^8.0.0","@capacitor/core":"^8.0.0"},
+  "devDependencies":{"@capacitor/cli":"^8.0.0"},
+  "scripts":{"prepareweb":"node prepare.cjs","initialize":"npm run prepareweb && cap add android","sync":"npm run prepareweb && cap sync android","studio":"cap open android"}
+}
